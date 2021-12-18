@@ -2,3 +2,5 @@
 class Widget5; end
 # change at step 17
 class Widget5; end
+# change at step 29
+class Widget5; end
