@@ -6,3 +6,5 @@ class Widget1; end
 class Widget1; end
 # change at step 49
 class Widget1; end
+# change at step 61
+class Widget1; end
