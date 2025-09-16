@@ -18,3 +18,5 @@ class Widget11; end
 class Widget11; end
 # change at step 131
 class Widget11; end
+# change at step 143
+class Widget11; end
