@@ -1,2 +1,4 @@
 id,email,note
 1,dump-120@example.invalid,CANARY-dump-120
+# CANARY-dump-pr4 change 1
+# CANARY-dump-pr4 change 2
